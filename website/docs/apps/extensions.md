@@ -33,8 +33,10 @@ The Ever Teams browser extension (`apps/extensions`) enables quick time tracking
 apps/extensions/
 ├── background.ts      # Service worker (timer logic, API calls)
 ├── popup.tsx           # Extension popup UI
-├── content.tsx         # Content script (page injection)
+├── options.tsx         # Options page (API and web app addresses)
 ├── components/         # UI components
+├── lib/                # API client, session store, i18n
+├── locales/            # Translations
 ├── hooks/              # Extension-specific hooks
 ├── typescript/         # TypeScript utility types
 └── misc/               # Utility functions
@@ -46,7 +48,7 @@ apps/extensions/
 | ----------------- | ------------------------------------------------- |
 | **background.ts** | Service worker for background timer and API sync  |
 | **popup.tsx**     | Main extension popup with timer and task controls |
-| **content.tsx**   | Content script for page-level integrations        |
+| **options.tsx**   | Options page: the API and web app addresses       |
 
 ## Development
 
