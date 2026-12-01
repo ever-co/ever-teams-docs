@@ -133,14 +133,16 @@ apps/server-web/
 
 ### `apps/extensions` — Browser Extension
 
-Built with **Plasmo**, targeting Chrome and Firefox:
+Built with **Plasmo**, targeting Chrome (Manifest V3):
 
 ```
 apps/extensions/
 ├── background.ts          # Service worker
 ├── popup.tsx              # Extension popup UI
-├── content.tsx            # Content script
+├── options.tsx            # Options page
 ├── components/            # UI components
+├── lib/                   # API client, session store, i18n
+├── locales/               # Translations
 ├── hooks/                 # Extension-specific hooks
 ├── typescript/            # TypeScript utilities
 └── misc/                  # Miscellaneous utilities

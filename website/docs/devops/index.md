@@ -53,10 +53,10 @@ The project includes **34 GitHub Actions workflows** in `.github/workflows/`:
 
 ### Extensions
 
-| Workflow              | Trigger           | Description                   |
-| --------------------- | ----------------- | ----------------------------- |
-| `extensions.dev.yml`  | Push to `develop` | Build browser extension (dev) |
-| `extensions.prod.yml` | Push to `main`    | Build and publish extension   |
+| Workflow              | Trigger           | Description                                                                 |
+| --------------------- | ----------------- | --------------------------------------------------------------------------- |
+| `extensions.dev.yml`  | Push to `develop` | Build and zip the Chrome extension                                          |
+| `extensions.prod.yml` | Push to `main`    | Build and zip the Chrome extension (the store-publish step is commented out) |
 
 ### Releases
 
