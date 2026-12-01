@@ -38,7 +38,7 @@ The GitHub integration is implemented by the **Ever Gauzy API** (the *Integratio
 
 If you run your own backend, set them in the environment of the Gauzy API process or container, not in the `.env` file shown under [Connecting Ever Teams to Your Backend](../architecture/backend.md#connecting-ever-teams-to-your-backend), which only configures the web app. How the API loads its environment depends on how you start it; follow the [Ever Gauzy README](https://github.com/ever-co/ever-gauzy/blob/develop/README.md) for that.
 
-The web app needs one GitHub setting of its own: `NEXT_PUBLIC_GITHUB_APP_NAME`, the slug of the same GitHub App. Team settings use it to build the app's install link (`https://github.com/apps/<slug>/installations/new`). When it is not set, no install link is offered.
+The web app reads one GitHub value for the integration: `NEXT_PUBLIC_GITHUB_APP_NAME`, which [Configuration](../getting-started/configuration.md) lists with the sign-in variables. Set it to the slug of this GitHub App. Team settings build the App's install link from it (`https://github.com/apps/<slug>/installations/new`), and offer no install link when it is not set. The same variable, with `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET`, also turns on the GitHub sign-in button.
 :::
 
 | Variable                      | Description                 |
