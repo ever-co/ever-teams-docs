@@ -3,7 +3,7 @@ id: extensions
 title: Browser Extensions
 sidebar_label: Browser extensions
 sidebar_position: 4
-description: Ever Teams browser extension for Chrome and Firefox.
+description: Ever Teams browser extension for Chrome (Manifest V3).
 ---
 
 # Browser Extensions
@@ -16,7 +16,7 @@ The Ever Teams browser extension (`apps/extensions`) enables quick time tracking
 | ------------- | -------------------------------- |
 | **Framework** | [Plasmo](https://www.plasmo.com) |
 | **Manifest**  | Chrome MV3                       |
-| **Browsers**  | Chrome, Firefox                  |
+| **Browsers**  | Chrome (only build target)       |
 | **Styling**   | Tailwind CSS                     |
 
 ## Features
@@ -81,5 +81,5 @@ From the monorepo root, `yarn build:extensions` builds the extension too (see th
 
 ## CI/CD
 
-- `extensions.dev.yml` — Development builds
-- `extensions.prod.yml` — Production builds and store submission
+- `extensions.dev.yml` — On push to `develop`, builds and zips the Chrome MV3 extension (`yarn build -- --zip`)
+- `extensions.prod.yml` — The same build on push to `main`. Its store-publish step (`PlasmoHQ/bpp`) is commented out, so nothing is submitted to a browser store

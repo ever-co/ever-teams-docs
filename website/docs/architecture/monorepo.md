@@ -133,7 +133,7 @@ apps/server-web/
 
 ### `apps/extensions` — Browser Extension
 
-Built with **Plasmo**, targeting Chrome and Firefox:
+Built with **Plasmo**, targeting Chrome (Manifest V3):
 
 ```
 apps/extensions/
