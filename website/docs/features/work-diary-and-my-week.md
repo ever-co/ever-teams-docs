@@ -66,6 +66,6 @@ My week is a page to read: time is added and corrected in the Work diary or in t
 
 ## Related
 
-- **[Time Tracking](./time-tracking)**: the timer that fills these pages
-- **[Timesheets](./timesheets)**: the team's time, for managers
-- **[Reports](./reports)**: time and activity across the team
+- **[Time Tracking](./time-tracking.md)**: the timer that fills these pages
+- **[Timesheets](./timesheets.md)**: the team's time, for managers
+- **[Reports](./reports.md)**: time and activity across the team

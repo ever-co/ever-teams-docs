@@ -12,7 +12,7 @@ The **Reports** group of the sidebar holds seven pages. It is shown to team mana
 
 | Report | What it answers |
 | ------ | --------------- |
-| [Timesheets](./timesheets) | What did each member track, and is it approved? |
+| [Timesheets](./timesheets.md) | What did each member track, and is it approved? |
 | Time & activity | Where did the time go, by day, member, project, task, client or label? |
 | Manual time edits | How much time was added or changed by hand? |
 | Weekly limit | Who is near or over their weekly limit? |
@@ -95,6 +95,6 @@ Shows, for each project with a budget in hours or in cost, what is **Spent**, **
 
 ## Related
 
-- **[Timesheet Management](./timesheets)**: approve and correct the time the reports sum
-- **[Daily Plans](./daily-plans)**: the plans behind Actual & expected hours
-- **[Time Tracking](./time-tracking)**: where the time comes from
+- **[Timesheet Management](./timesheets.md)**: approve and correct the time the reports sum
+- **[Daily Plans](./daily-plans.md)**: the plans behind Actual & expected hours
+- **[Time Tracking](./time-tracking.md)**: where the time comes from

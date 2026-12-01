@@ -77,5 +77,5 @@ Signing out removes that browser from your devices, so a shared computer stops r
 
 ## Related
 
-- **[Settings](./settings)**: the other pages of your account
-- **[Task Management](./task-management)**: where assignments, mentions and comments come from
+- **[Settings](./settings.md)**: the other pages of your account
+- **[Task Management](./task-management.md)**: where assignments, mentions and comments come from
