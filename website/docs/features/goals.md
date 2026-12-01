@@ -63,4 +63,4 @@ A person can change their own goals. A manager can change the goals of the membe
 
 ## Related
 
-- **[Time Tracking](./time-tracking)**: the tracked time goals are measured from
+- **[Time Tracking](./time-tracking.md)**: the tracked time goals are measured from

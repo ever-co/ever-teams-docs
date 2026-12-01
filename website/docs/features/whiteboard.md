@@ -56,5 +56,5 @@ When the address is missing or not valid, **Open whiteboard** opens the whiteboa
 
 ## Related
 
-- **[Meet](./meet)**: the other choice of the Collaborate button
-- **[Teams](./teams)**: the teammates you can invite
+- **[Meet](./meet.md)**: the other choice of the Collaborate button
+- **[Teams](./teams.md)**: the teammates you can invite

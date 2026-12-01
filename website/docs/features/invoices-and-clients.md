@@ -97,6 +97,6 @@ Invoices state what a client is billed per hour, which is why seeing them also a
 
 ## Related
 
-- **[Projects](./projects)**: where a project gets its client
-- **[Time Tracking](./time-tracking)**: where billable time comes from
-- **[Roles and Permissions](./roles-permissions)**: who holds which permission
+- **[Projects](./projects.md)**: where a project gets its client
+- **[Time Tracking](./time-tracking.md)**: where billable time comes from
+- **[Roles and Permissions](./roles-permissions.md)**: who holds which permission

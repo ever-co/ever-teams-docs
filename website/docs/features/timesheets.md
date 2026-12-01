@@ -76,6 +76,6 @@ A team manager approves or rejects the timesheets of the members of the teams th
 
 ## Related
 
-- **[Time Tracking](./time-tracking)**: where the time comes from
-- **[Reports](./reports)**: the same time, summed and compared
-- **[Roles and Permissions](./roles-permissions)**: who holds which permission
+- **[Time Tracking](./time-tracking.md)**: where the time comes from
+- **[Reports](./reports.md)**: the same time, summed and compared
+- **[Roles and Permissions](./roles-permissions.md)**: who holds which permission
