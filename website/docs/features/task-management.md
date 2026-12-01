@@ -163,8 +163,8 @@ Task management connects to the rest of Ever Teams. Follow the page that matches
 | Group tasks under a project                     | [Projects](./projects.md)                                         |
 | Plan which tasks to work on today               | [Daily Plans](./daily-plans.md)                                   |
 | Move tasks between statuses visually            | [Kanban Board](./kanban.md)                                       |
-| See tasks by due date                           | [Calendar View](./calendar.md)                                    |
-| Change statuses, priorities, sizes or issue types | [Settings → Task Configuration](./settings.md#task-configuration) |
+| See tracked time on a calendar                  | [Calendar View](./calendar.md)                                    |
+| Change statuses, priorities, sizes or labels    | [Settings → Task Configuration](./settings.md#task-configuration) |
 | Understand roles and permissions                | [Roles & Permissions](./roles-permissions.md)                     |
 | Work with tasks from code                       | [API Reference → Tasks](../api-reference/index.md#tasks)          |
 
