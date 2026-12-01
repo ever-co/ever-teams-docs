@@ -17,6 +17,8 @@ Ever Teams provides a rich set of features for work management, time tracking, a
 - **[Projects](./projects)** — Organize work into projects with dedicated views.
 - **[Invoices and Clients](./invoices-and-clients)** — Bill clients for billable tracked time, by email, with online payment.
 - **[Daily Plans](./daily-plans)** — Plan your workday with structured daily task lists.
+- **[Goals](./goals)** — Time goals for a person or a team, per day, week or month, with progress from tracked time.
+- **[Work Diary and My Week](./work-diary-and-my-week)** — Your own day and week: tracked time, tasks, screenshots, apps, and time against your weekly limit.
 
 ## Views & Visualization
 
@@ -26,9 +28,17 @@ Ever Teams provides a rich set of features for work management, time tracking, a
 
 ## Collaboration
 
+- **[Inbox and Notifications](./inbox-and-notifications)** — The Inbox, notification settings, and email and browser notifications.
 - **[Video Conferencing (Meet)](./meet)** — Built-in video meetings with Jitsi or LiveKit.
+- **[Whiteboard](./whiteboard)** — Sketch alone in the web app, or live with teammates in the Board app.
 - **[Timesheet Management](./timesheets)** — Submit, review, and approve team timesheets.
 - **[Reports & Analytics](./reports)** — Detailed activity, time, and productivity reports.
+
+## Account & Access
+
+- **[Authentication](./authentication)** — Authentication methods and sign-in flows.
+- **[Account Security](./account-security)** — Two-factor authentication, recovery codes, sessions, personal API tokens, and leaving teams or deleting your account.
+- **[Forgot Password](./forgot-password)** — Request a reset link and set a new password.
 
 ## Configuration & Integrations
 
