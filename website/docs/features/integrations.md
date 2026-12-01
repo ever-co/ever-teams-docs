@@ -33,12 +33,22 @@ The GitHub integration enables bidirectional sync between Ever Teams and GitHub:
 
 #### Configuration
 
+:::info Where these settings live
+The GitHub integration is implemented by the **Ever Gauzy API** (the *Integration Service* and *Webhook Handler* in the [architecture diagram](#integration-architecture) below), not by the Ever Teams web app. The `GAUZY_GITHUB_*` variables below therefore belong to the environment of your Gauzy API server. They are **not** part of the web app's `apps/web/.env.local` file, and they are separate from the GitHub **sign-in** variables described in [Configuration](../getting-started/configuration.md) and [Authentication](./authentication.md).
+
+If you run your own backend, set them in the environment of the Gauzy API process or container, not in the `.env` file shown under [Connecting Ever Teams to Your Backend](../architecture/backend.md#connecting-ever-teams-to-your-backend), which only configures the web app. How the API loads its environment depends on how you start it; follow the [Ever Gauzy README](https://github.com/ever-co/ever-gauzy/blob/develop/README.md) for that.
+
+The web app reads one GitHub value for the integration: `NEXT_PUBLIC_GITHUB_APP_NAME`, which [Configuration](../getting-started/configuration.md) lists with the sign-in variables. Set it to the slug of this GitHub App. Team settings build the App's install link from it (`https://github.com/apps/<slug>/installations/new`), and offer no install link when it is not set. The same variable, with `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET`, also turns on the GitHub sign-in button.
+:::
+
 | Variable                      | Description                 |
 | ----------------------------- | --------------------------- |
 | `GAUZY_GITHUB_CLIENT_ID`      | GitHub OAuth Client ID      |
 | `GAUZY_GITHUB_CLIENT_SECRET`  | GitHub OAuth Client Secret  |
 | `GAUZY_GITHUB_APP_ID`         | GitHub App ID               |
 | `GAUZY_GITHUB_APP_NAME`       | GitHub App name             |
+| `GAUZY_GITHUB_APP_PRIVATE_KEY` | GitHub App private key, base64-encoded |
+| `GAUZY_GITHUB_POST_INSTALL_URL` | Where the API sends the browser after the app is installed. For Ever Teams, set it to the web app's `/integration/github` page; unset, it is the Gauzy web UI's setup page |
 | `GAUZY_GITHUB_WEBHOOK_URL`    | Webhook endpoint URL        |
 | `GAUZY_GITHUB_WEBHOOK_SECRET` | Webhook verification secret |
 
